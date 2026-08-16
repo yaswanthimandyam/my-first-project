@@ -1,0 +1,16 @@
+PS E:\movie-recommender> dir
+
+
+    Directory: E:\movie-recommender
+
+
+Mode                 LastWriteTime       Length
+----                 -------------       ------
+d-----        13-05-2026  03:53 PM             
+-a----        04-04-2026  03:01 PM          669
+-a----        10-04-2026  11:17 AM            0
+-a----        10-04-2026  11:34 AM          404
+-a----        10-04-2026  11:34 AM          114
+
+
+PS E:\movie-recommender> 

@@ -1,0 +1,10 @@
+[Running] python -u "e:\movie-recommender\scripts\movie_logic.py"
+Since you liked Marvel, you should watch: Iron Man
+
+[Done] exited with code=0 in 0.136 seconds
+
+[Running] python -u "e:\movie-recommender\scripts\movie_logic.py"
+Since you liked Marvel, you should watch: Avengers
+
+[Done] exited with code=0 in 0.168 seconds
+

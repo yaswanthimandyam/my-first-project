@@ -1,0 +1,3 @@
+Your project is safely isolated in: E:\movie-recommender\.venv\Scripts\python.exe
+Environment Python Version: 3.13.2
+(.venv) PS E:\movie-recommender> 
